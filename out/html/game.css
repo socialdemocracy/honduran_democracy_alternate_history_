@@ -568,8 +568,8 @@ table {
     text-decoration-style: dotted;
 }
 :root {
---plh: #E83838
---pnh: #0084C1
+--plh: #E83838;
+--pnh: #0084C1;
 }
 .mytooltip {
   position: relative;
