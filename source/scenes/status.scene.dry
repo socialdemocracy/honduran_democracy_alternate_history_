@@ -32,8 +32,8 @@ President: [? if president_party == "PLH": <span style="color: var(--plh);">[+ p
 Congress of Deputies composition:
 
 <table>
-PLH: [+ plh_r +]%
-PNH: [+ pnh_r +]%
+<tr><td>PLH: [+ plh_r +]%</div></div></td></tr>
+<tr><td>PNH: [+ pnh_r +]%</div></div></td></tr>
 </table>
 
 [? if plh_in_government = 1 : Budget: [+ budget +] ?]
