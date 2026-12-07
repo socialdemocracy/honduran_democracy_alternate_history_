@@ -352,14 +352,17 @@ a.card {
   width: 120px;
   height: 150px;
   box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
-  border: 10px solid var(--card-border-color);
+  border: 8px solid var(--card-border-color);
   margin-bottom: 0.5em;
   position: relative;
+  transition: transform 1s, filter 1s
 }
+
 a.card:hover {
+   z-index: 999;
+  filter: brightness(105%);
   box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.2);
-  left: -5px;
-  top: -5px;
+  transform: translate(-5px,-5px)
 }
 div.blank-card {
   display: inline-block;
