@@ -27,7 +27,7 @@ Internal dissent: [+ dissent_percent : dissent +]
 
 = Government
 
-President: [? if president_party == "PLH": <span style="color: var(--plh);">[+ president +]/span>?][? if president_party == "PNH": <span style="color: var(--pnh);">[+ president +]/span>?] ([+ president_party +])
+President: [? if president_party == "PLH": <span style="color: var(--plh);">[+ president +]</span>?][? if president_party == "PNH": <span style="color: var(--pnh);">[+ president +]</span>?] ([+ president_party +])
 
 Congress of Deputies composition:
 
