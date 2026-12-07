@@ -398,6 +398,8 @@ Q.economic_records = [];
 // State of the government
 Q.president = "Barahona";
 Q.president_party = "PNH";
+Q.vice_president = "Quezada";
+Q.vice_president_party = "PNH";
 // starting chancellor: Wilhelm Marx
 Q.chancellor = "Marx";
 Q.chancellor_party = 'Z';
@@ -572,8 +574,8 @@ Q.no_majority_elections = 0;
 // elections are not on a timer, but rather there is an indicator for whether you're in an electoral cycle.
 Q.in_election = 1;
 Q.next_election_year = 1928;
-Q.next_election_month = 5;
-Q.next_election_time = 5;
+Q.next_election_month = 10;
+Q.next_election_time = 10;
 // government affairs timers
 Q.agricultural_policy_timer = 0;
 Q.domestic_enemies_timer = 0;
