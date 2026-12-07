@@ -29,6 +29,8 @@ Internal dissent: [+ dissent_percent : dissent +]
 
 President: [? if president_party == "PLH": <span style="color: var(--plh);">[+ president +]</span>?][? if president_party == "PNH": <span style="color: var(--pnh);">[+ president +]</span>?] ([+ president_party +])
 
+Vice-President: [? if vice_president_party == "PLH": <span style="color: var(--plh);">[+ vice_president +]</span>?][? if vice_president_party == "PNH": <span style="color: var(--pnh);">[+ vice_president +]</span>?] ([+ vice_president_party +])
+
 Congress of Deputies composition:
 
 <table>
