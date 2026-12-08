@@ -73,12 +73,12 @@ on-departure: nazi_urgency = 1 if (nazi_urgency == 0 and nsdap_r >= 15)
 on-display: {!
 data = [
     {
-        "id": "plh,
+        "id": "plh",
         "legend": "PLH",
         "name": "PLH",
         "seats": Math.round(Q.plh_r*5),
-}
-
+    }
+];
 data.push({
         "id": "pnh",
         "legend": "PNH",
