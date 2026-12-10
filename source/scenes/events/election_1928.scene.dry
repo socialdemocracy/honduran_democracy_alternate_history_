@@ -57,7 +57,6 @@ if (Q.electoral_threshold && Q.electoral_threshold > 0) {
         var sign = Q['change_' + party + '_r'] > 0 ? '+'  : '';
         Q['str_change_' + party] = sign + Q['change_' + party + '_r'];//.toFixed(1);
   } 
-}
 // coalitions
 Q.plh_congress = Q.plh_r;
 Q.pnh_congress = Q.pnh_r
