@@ -6,6 +6,8 @@ view-if: (year = next_election_year and month >= next_election_month) or (year >
 on-departure: month_actions += 1; in_election = 0; next_election_year = next_election_year + 4; n_elections += 1; next_election_time = time + 48; papen_chancellor_timer = 4; hindenburg_dismissal_timer = 6;
 set-jump: post_election_1928
 
+=  National Congress Elections
+
 The National Congress is to be elected now..
 
 - @election_algorithm: May we do our best...
@@ -110,9 +112,9 @@ go-to: coalition_menu
 
 {!<table>!} 
 {!<tr><td>Party</td><td>Vote share</td><td>% Change</td></tr>!}
-{!<tr><td><div class="box" style='background-color: var(--plh); outline: 2px; outline-style: solid;'> </div> !} PLH: {!</td><td>!} **[+ plh_r +]%** {!</td><td>!} **[+ str_change_plh +]** {!</td></tr>!}
+{!<tr><td><div class="box" style='background-color: var(--plh); outline: 2px; outline-style: solid;'> </div> !} PLH: {!</td><td>!} **[+ plh_r +]%** {!</td><td>!} **[+ str_change_plh +]%** {!</td></tr>!}
 
-{!<tr><td><div class="box" style='background-color: var(--pnh)'> </div> !}PNH: {!</td><td>!} [+ pnh_r +]% {!</td><td>!} [+ str_change_pnh +] {!</td></tr>!} 
+{!<tr><td><div class="box" style='background-color: var(--pnh)'> </div> !}PNH: {!</td><td>!} [+ pnh_r +]% {!</td><td>!} [+ str_change_pnh +]% {!</td></tr>!} 
 {!</table>!}
 
 The [? if pnh_r > 50: PNH?][? if plh_r > 50: PLH?] has gained control of Congress.
